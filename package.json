@@ -1,0 +1,20 @@
+{
+  "name": "03backend_setup",
+  "version": "1.0.0",
+  "description": "Backend Project",
+  "homepage": "https://github.com/srk14-04/Backend#readme",
+  "bugs": {
+    "url": "https://github.com/srk14-04/Backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srk14-04/Backend.git"
+  },
+  "license": "ISC",
+  "author": "sumedh kuralkar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
